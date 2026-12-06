@@ -31,20 +31,24 @@
 | [0021-merge-two-sorted-lists](https://github.com/Prakhar8090/Leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/Prakhar8090/Leetcode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/Prakhar8090/Leetcode/tree/main/0203-remove-linked-list-elements/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/Prakhar8090/Leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Prakhar8090/Leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/Prakhar8090/Leetcode/tree/main/0203-remove-linked-list-elements/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/Prakhar8090/Leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/Prakhar8090/Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/Prakhar8090/Leetcode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/Prakhar8090/Leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Prakhar8090/Leetcode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0234-palindrome-linked-list](https://github.com/Prakhar8090/Leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [1441-build-an-array-with-stack-operations](https://github.com/Prakhar8090/Leetcode/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
