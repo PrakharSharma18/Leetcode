@@ -8,6 +8,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/Prakhar8090/Leetcode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Prakhar8090/Leetcode/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Prakhar8090/Leetcode/tree/main/0485-max-consecutive-ones/) | Easy |
+| [1051-height-checker](https://github.com/Prakhar8090/Leetcode/tree/main/1051-height-checker/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Prakhar8090/Leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1441-build-an-array-with-stack-operations](https://github.com/Prakhar8090/Leetcode/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 ## Hash Table
@@ -21,10 +22,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/Prakhar8090/Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
+| [1051-height-checker](https://github.com/Prakhar8090/Leetcode/tree/main/1051-height-checker/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Prakhar8090/Leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1051-height-checker](https://github.com/Prakhar8090/Leetcode/tree/main/1051-height-checker/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Prakhar8090/Leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
@@ -64,4 +67,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/Prakhar8090/Leetcode/tree/main/0013-roman-to-integer/) | Easy |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1051-height-checker](https://github.com/Prakhar8090/Leetcode/tree/main/1051-height-checker/) | Easy |
 <!---LeetCode Topics End-->
