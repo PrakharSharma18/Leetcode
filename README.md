@@ -6,6 +6,7 @@
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/Prakhar8090/Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Prakhar8090/Leetcode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0198-house-robber](https://github.com/Prakhar8090/Leetcode/tree/main/0198-house-robber/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Prakhar8090/Leetcode/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Prakhar8090/Leetcode/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1051-height-checker](https://github.com/Prakhar8090/Leetcode/tree/main/1051-height-checker/) | Easy |
@@ -77,4 +78,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0409-longest-palindrome](https://github.com/Prakhar8090/Leetcode/tree/main/0409-longest-palindrome/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0198-house-robber](https://github.com/Prakhar8090/Leetcode/tree/main/0198-house-robber/) | Medium |
 <!---LeetCode Topics End-->
