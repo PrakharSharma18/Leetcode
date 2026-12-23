@@ -10,6 +10,7 @@
 | [0198-house-robber](https://github.com/Prakhar8090/Leetcode/tree/main/0198-house-robber/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Prakhar8090/Leetcode/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Prakhar8090/Leetcode/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0997-find-the-town-judge](https://github.com/Prakhar8090/Leetcode/tree/main/0997-find-the-town-judge/) | Easy |
 | [1051-height-checker](https://github.com/Prakhar8090/Leetcode/tree/main/1051-height-checker/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Prakhar8090/Leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1441-build-an-array-with-stack-operations](https://github.com/Prakhar8090/Leetcode/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
@@ -20,6 +21,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/Prakhar8090/Leetcode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0409-longest-palindrome](https://github.com/Prakhar8090/Leetcode/tree/main/0409-longest-palindrome/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Prakhar8090/Leetcode/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
+| [0997-find-the-town-judge](https://github.com/Prakhar8090/Leetcode/tree/main/0997-find-the-town-judge/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Prakhar8090/Leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -104,4 +106,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Prakhar8090/Leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0997-find-the-town-judge](https://github.com/Prakhar8090/Leetcode/tree/main/0997-find-the-town-judge/) | Easy |
 <!---LeetCode Topics End-->
