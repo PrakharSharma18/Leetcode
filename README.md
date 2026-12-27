@@ -67,6 +67,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/Prakhar8090/Leetcode/tree/main/0013-roman-to-integer/) | Easy |
+| [0069-sqrtx](https://github.com/Prakhar8090/Leetcode/tree/main/0069-sqrtx/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Prakhar8090/Leetcode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -110,4 +111,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0997-find-the-town-judge](https://github.com/Prakhar8090/Leetcode/tree/main/0997-find-the-town-judge/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/Prakhar8090/Leetcode/tree/main/0069-sqrtx/) | Easy |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/Prakhar8090/Leetcode/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
