@@ -63,18 +63,21 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1441-build-an-array-with-stack-operations](https://github.com/Prakhar8090/Leetcode/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Prakhar8090/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/Prakhar8090/Leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0069-sqrtx](https://github.com/Prakhar8090/Leetcode/tree/main/0069-sqrtx/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Prakhar8090/Leetcode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Prakhar8090/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/Prakhar8090/Leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/Prakhar8090/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0409-longest-palindrome](https://github.com/Prakhar8090/Leetcode/tree/main/0409-longest-palindrome/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Prakhar8090/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
