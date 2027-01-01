@@ -122,8 +122,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/Prakhar8090/Leetcode/tree/main/0069-sqrtx/) | Easy |
+| [0278-first-bad-version](https://github.com/Prakhar8090/Leetcode/tree/main/0278-first-bad-version/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/Prakhar8090/Leetcode/tree/main/0069-sqrtx/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Prakhar8090/Leetcode/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
